@@ -29,7 +29,7 @@ qtcloud-devops release publish --version <VERSION> --yes
 
 `--version` 只吃两种写法：`vX.Y.Z` 或 `scope/vX.Y.Z`。本仓根版本标签是不带 `v` 的 `0.1.0-beta.x`，CLI 会报「版本号格式错误」——根发布只能手工：`git tag <版本>` + `git push origin <版本>` + `gh release create`。
 
-已知缺陷（qtcloud-devops 0.11.0）：Release 正文一律从**仓根** `CHANGELOG.md` 按版本号抽段，不看 scope 的 CHANGELOG。于是 scope 发版拿到的是根里同号的那段，根里没同号段就是空正文。发完逐个人工对一遍，用 `gh release edit <tag> --notes-file` 改对。
+已知缺陷（qtcloud-devops 0.11.0）：Release 正文一律从**仓根** `CHANGELOG.md` 按版本号抽段，不看 scope 的 CHANGELOG。于是 scope 发版拿到的是根里同号的那段，根里没同号段就是空正文。源仓已修（改取 scope 的，缺失才回退仓根），但还没发新版——装的仍是 0.11.0 就照样取错。发完逐个人工对一遍，用 `gh release edit <tag> --notes-file` 改对。
 
 ### Step 3: 检查发布后状态
 
