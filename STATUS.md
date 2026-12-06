@@ -1,13 +1,13 @@
 # quanttide-product 状态报告
 
 > 更新日期：2026-12-06
-> 最新主仓库 commit：5cb59fb
+> 最新主仓库 commit：见 `git log -1`
 
 ## apps/ — 应用
 
 | 子模块 | 版本 | commit |
 |--------|------|--------|
-| `qtcloud-product` | 0.1.0-beta.6 | f3a8be4 |
+| `qtcloud-product` | 0.1.0-beta.7 | 4f4f0f5 |
 
 ## data/ — 陈述性记忆
 
@@ -53,7 +53,8 @@
 | 官网 | https://product.cloud.quanttide.com（`qtcloud-product-site` 桶） |
 | 工作台 | https://studio.product.cloud.quanttide.com（`qtcloud-product-studio` 桶） |
 | 小程序 | https://lite.product.cloud.quanttide.com（`qtcloud-product-lite` 桶） |
+| 服务端 | https://qtclouduct-prod-bongtrosfa.cn-hangzhou.fcapp.run（FC 3.0 custom-container，`qtcloud-product-prod`） |
 | 部署链路 | `<scope>/*` tag → GitHub Actions → `ossutil` 上传 OSS → 刷新阿里云 CDN |
 | IaC | `apps/qtcloud-product/manifests/terraform`（OSS 桶 + CDN + DNS，状态存 OSS `quanttide-product/terraform.tfstate`） |
 | 证书 | acme.sh 签发，每站单域名证书（DNS-01，自动续期 + CDN reload） |
-| 未部署 | 服务端（`src/provider`，Go）、命令行（`src/cli`，未发 crates.io） |
+| 未部署 | 命令行（`src/cli`，未发 crates.io；`release` 五命令仍是空壳） |
