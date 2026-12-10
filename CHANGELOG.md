@@ -9,6 +9,7 @@
 
 ### 新增
 
+- 产品研发档案补齐评估档案：`data/profile` 下 qtdata、qtclass、qtcloud、qtcloud-data 新增 `evaluation.md`，新建 qtconsult（index / requirement / evaluation），依据是 2026-12-10 CEO 办公室对 site → lite/studio 的实测
 - 注册子模块：`data/intention`（产品研发意图，quanttide-intention-of-product-development）、`data/roadmap`（产品研发路线图，quanttide-roadmap-of-product-development）、`docs/essay`（产品研发札记，quanttide-essay-of-product-development）——三仓骨架初始化后注册
 - 注册子模块：`docs/bylaw`（产品研发章程，quanttide-bylaw-of-product-development）
 
